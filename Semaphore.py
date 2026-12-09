@@ -16,3 +16,5 @@ for i in range(10):
     Patient = threading.Thread(target=enter_examinationroom,args=(i,))
     patients.append(Patient)
     Patient.start()
+# Semaphore code
+
