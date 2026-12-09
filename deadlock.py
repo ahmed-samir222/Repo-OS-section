@@ -28,3 +28,4 @@ b = threading.Thread(target=thread_2)
 a.start()
 b.start()
 
+# Deadlock code
