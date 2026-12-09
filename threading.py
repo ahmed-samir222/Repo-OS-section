@@ -17,3 +17,4 @@ a = threading.Thread(target= print_1,name="Thread 1")
 b = threading.Thread(target=print_2,name= "Thread 2")
 a.start()
 b.start()
+# thread code
